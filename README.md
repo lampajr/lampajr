@@ -20,15 +20,17 @@
 
 ### :man_technologist: About Me :
 
-- 🔭 I am a dedicated software engineer with a fervent passion for exploring new technologies. I worked as a software engineer for Red Hat, where I've had the chance to pitch in on various open-source projects across different communities like [Kiegroup](https://github.com/kiegroup), [Opendatahub](https://github.com/opendatahub-io), [Kubeflow](https://github.com/kubeflow), and lately [Hyperfoil](https://github.com/Hyperfoil).
+- 🔭 I am a Senior Software Engineer at **Netflix**, where I design and drive autonomous, large-scale migrations across thousands of projects.
 
-- :construction_worker: I was a lead maintainer of [Hyperfoil](https://github.com/Hyperfoil/Hyperfoil), a Java microservice-oriented distributed benchmark framework, and [Horreum](https://github.com/Hyperfoil/Horreum), a general-purpose automated performance anomaly detection system; and I also was one of the original creator of [Kubeflow/model-registry](https://github.com/kubeflow/model-registry), a tool providing a way to index and manage models, versions, and ML artifacts metadata.
+- 🧑‍🔬 Previously, I was a software engineer at Red Hat & IBM, where I've had the chance to pitch in on various open-source projects across different communities like [Kiegroup](https://github.com/kiegroup), [Opendatahub](https://github.com/opendatahub-io), [Kubeflow](https://github.com/kubeflow), and [Hyperfoil](https://github.com/Hyperfoil). Before that, I worked in the FinTech industry.
 
-- :bulb: Creator of [**kiegroup/git-backporting**](https://github.com/kiegroup/git-backporting), a fully configurable command line tool (and GitHub action) that provides capabilities to backport pull requests or merge requests in an automated way on different Git platforms.
+- :construction_worker: I was a lead maintainer of [Hyperfoil](https://github.com/Hyperfoil/Hyperfoil), a Java microservice-oriented distributed benchmark framework, and [Horreum](https://github.com/Hyperfoil/Horreum), a general-purpose automated performance anomaly detection system; and I also was one of the original creators of [Kubeflow/model-registry](https://github.com/kubeflow/model-registry), a tool providing a way to index and manage models, versions, and ML artifacts metadata.
 
-- :zap: In my free time, I love playing sports ⚽ and reading manga 📚.
+- :bulb: Creator of [**kiegroup/git-backporting**](https://github.com/kiegroup/git-backporting), a fully configurable command line tool (and GitHub action) that provides capabilities to backport pull requests or merge requests in an automated way on different Git platforms. I still actively maintain it in my free time.
 
-- :mailbox: How to reach me: [![Personal GMail Badge](https://img.shields.io/badge/Personal-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:a.lamparelli95@gmail.com) [![Work GMail Badge](https://img.shields.io/badge/work-red?style=flat-square&logo=red-hat&logoColor=white)](mailto:andrea.lamparelli@redhat.com)
+- :zap: Also in my free time, I love playing sports ⚽ and reading manga 📚.
+
+- :mailbox: How to reach me: [![Personal GMail Badge](https://img.shields.io/badge/Personal-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:a.lamparelli95@gmail.com)
 
 ---
 <!-- 
