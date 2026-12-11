@@ -30,8 +30,6 @@
 
 - :zap: Also in my free time, I love playing sports ⚽ and reading manga 📚.
 
-- :mailbox: How to reach me: [![Personal GMail Badge](https://img.shields.io/badge/Personal-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:a.lamparelli95@gmail.com)
-
 ---
 <!-- 
 ### :hammer_and_wrench: Languages and Tools :
